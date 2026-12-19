@@ -3,6 +3,8 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.png">
     <img src="assets/title-light.png" alt="AReA: Adaptive Receptive-Field Attention for Efficient High-Resolution Diffusion Transformers" width="640">
   </picture>
+  <br>
+  <strong>🎉 <a href="https://openreview.net/forum?id=Jn2Vq1iyPC">Accepted at ICLR 2027</a></strong>
 </p>
 
 <p align="center">
